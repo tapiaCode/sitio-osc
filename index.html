@@ -1048,6 +1048,18 @@
             .parent small { display: block; font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--mute); }
             .parent b { display: block; font-family: var(--serif); font-size: 1.12rem; color: var(--wine); font-weight: 600; line-height: 1.35; }
             .parents-amp { font-family: var(--script); font-size: 2.2rem; color: var(--gold); line-height: 1; }
+            .map { margin: 30px auto 0; max-width: 460px; }
+            .map > small { font-size: 0.65rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--gold-l); }
+            .map-t { font-family: var(--serif); font-size: 1.7rem; color: #fff; margin-top: 2px; }
+            .map-t span { color: var(--gold-l); }
+            .map p { font-size: 0.9rem; margin: 4px 0 14px; }
+            .map-img { position: relative; display: block; width: 100%; padding: 0; border: 2px solid rgba(226, 194, 122, 0.55); border-radius: 16px; overflow: hidden; background: #f8f7ee; cursor: zoom-in; box-shadow: 0 18px 35px -18px rgba(0, 0, 0, 0.6); }
+            .map-img img { width: 100%; height: auto; display: block; }
+            .map-hl { position: absolute; left: 46.2%; top: 17.2%; width: 7.9%; height: 11.6%; border: 3px solid #d4a23c; border-radius: 4px; background: rgba(226, 194, 122, 0.28); animation: hl 1.6s ease-in-out infinite; }
+            @keyframes hl { 0%, 100% { box-shadow: 0 0 0 0 rgba(212, 162, 60, 0.7); } 50% { box-shadow: 0 0 0 10px rgba(212, 162, 60, 0); } }
+            .map-pin { position: absolute; left: 50.2%; top: 30.5%; transform: translateX(-50%); background: var(--wine); color: var(--gold-l); font-size: 0.62rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; white-space: nowrap; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35); }
+            .map-pin::before { content: ""; position: absolute; left: 50%; top: -5px; margin-left: -5px; border: 5px solid transparent; border-top: 0; border-bottom-color: var(--wine); }
+            .map-zoom { display: block; margin-top: 8px; font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
         </style>
     </head>
     <body>
@@ -1170,6 +1182,17 @@
                         <button type="button" id="party-play" aria-label="Reproducir video">
                             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
                         </button>
+                    </div>
+                    <div class="map">
+                        <small>Ubicación en la cancha</small>
+                        <h3 class="map-t">Toldo <span>N° 11</span></h3>
+                        <p>Búscanos en el toldo 11, frente al círculo central.</p>
+                        <button type="button" class="map-img" data-lb="img/croquis.webp" data-cap="Croquis de la fiesta · Toldo N° 11 · Oskar Colque">
+                            <img src="img/croquis.webp" width="879" height="821" loading="lazy" alt="Croquis de la Cancha Sintética con la ubicación de los toldos; Oskar Colque está en el toldo 11" />
+                            <span class="map-hl" aria-hidden="true"></span>
+                            <span class="map-pin" aria-hidden="true">Aquí · 11</span>
+                        </button>
+                        <span class="map-zoom">Toca para ampliar</span>
                     </div>
                     <div class="btns">
                         <a
@@ -1367,7 +1390,7 @@
                         <div class="parents-grid">
                             <div class="parent"><small>Madre</small><b>Jhenny Anahy Corpa Paredes</b></div>
                             <span class="parents-amp">&amp;</span>
-                            <div class="parent"><small>Padre</small><b>Oscar Colques Corpa</b></div>
+                            <div class="parent"><small>Padre</small><b>Oscar Colque Céspedes</b></div>
                         </div>
                     </div>
                 </div>
