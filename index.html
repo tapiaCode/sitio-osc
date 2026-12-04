@@ -1,0 +1,1517 @@
+<!doctype html>
+<html lang="es" class="lock">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+        <title>Invitación de Graduación · Oskar Esteban Colque Corpa</title>
+        <meta
+            name="description"
+            content="Acto de Graduación · Promoción 2026 · 6° &quot;B&quot; · Colegio Gabriel René Moreno Fe y Alegría · Sábado 12 de diciembre de 2026."
+        />
+        <meta name="theme-color" content="#1B2A4A" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="es_BO" />
+        <meta property="og:site_name" content="Invitación Digital · Promoción 2026" />
+        <meta property="og:url" content="https://tapiacode.github.io/sitio-osc/" />
+        <meta property="og:title" content="Invitación Digital · Graduación de Oskar Esteban Colque Corpa" />
+        <meta property="og:description" content="🎓 Promoción 2026 · 6° &quot;B&quot; · Colegio Gabriel René Moreno Fe y Alegría · Sábado 12 de diciembre de 2026." />
+        <meta property="og:image" content="https://tapiacode.github.io/sitio-osc/img/compartir.jpg" />
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Oskar Esteban Colque Corpa con toga y birrete" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Invitación Digital · Graduación de Oskar Esteban Colque Corpa" />
+        <meta name="twitter:description" content="🎓 Promoción 2026 · 6° &quot;B&quot; · Colegio Gabriel René Moreno Fe y Alegría · Sábado 12 de diciembre de 2026." />
+        <meta name="twitter:image" content="https://tapiacode.github.io/sitio-osc/img/compartir.jpg" />
+        <link
+            rel="icon"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231B2A4A'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-style='italic' fill='%23E2C27A'%3EOC%3C/text%3E%3C/svg%3E"
+        />
+        <link rel="preload" as="image" href="img/oskar.webp" type="image/webp" fetchpriority="high" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --cream: #f8f5ef;
+                --cream-2: #eee8dc;
+                --wine: #1b2a4a;
+                --wine-2: #2b4170;
+                --wine-d: #0c1429;
+                --gold: #b88a3e;
+                --gold-l: #e2c27a;
+                --ink: #1a2133;
+                --mute: #69707f;
+                --green: #1fa855;
+                --script: 'Great Vibes', cursive;
+                --serif: 'Playfair Display', Georgia, serif;
+                --sans: 'Montserrat', system-ui, sans-serif;
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            html.lock,
+            html.lock body {
+                overflow: hidden;
+            }
+            body {
+                font-family: var(--sans);
+                color: var(--ink);
+                background: var(--cream);
+                line-height: 1.65;
+                -webkit-font-smoothing: antialiased;
+                background-image:
+                    radial-gradient(circle at 20% 0%, rgba(184, 138, 62, 0.1), transparent 40%),
+                    radial-gradient(circle at 100% 60%, rgba(27, 42, 74, 0.06), transparent 45%);
+            }
+            img {
+                display: block;
+                max-width: 100%;
+            }
+            a {
+                color: inherit;
+            }
+
+            /* ===== SOBRE ===== */
+            #sobre {
+                position: fixed;
+                inset: 0;
+                z-index: 100;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 34px;
+                background: radial-gradient(ellipse at center, #22345c 0%, var(--wine-d) 75%);
+                transition:
+                    opacity 0.8s ease 0.2s,
+                    visibility 0.8s ease 0.2s;
+                cursor: pointer;
+                padding: 20px;
+            }
+            #sobre.gone {
+                opacity: 0;
+                visibility: hidden;
+            }
+            #sobre .hint-top {
+                font-family: var(--serif);
+                font-style: italic;
+                color: var(--gold-l);
+                font-size: 1.15rem;
+                text-align: center;
+                opacity: 0.9;
+            }
+            #sobre .hint-top b {
+                display: block;
+                font-family: var(--script);
+                font-style: normal;
+                font-weight: 400;
+                font-size: 2.6rem;
+                color: #fff;
+                line-height: 1.2;
+            }
+            .env {
+                position: relative;
+                width: min(340px, 86vw);
+                aspect-ratio: 3/2;
+                perspective: 1200px;
+            }
+            .env .back {
+                position: absolute;
+                inset: 0;
+                background: #e9d8be;
+                border-radius: 6px;
+                box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+            }
+            .env .card {
+                position: absolute;
+                left: 6%;
+                right: 6%;
+                top: 8%;
+                height: 86%;
+                background: var(--cream);
+                border-radius: 4px;
+                border: 1px solid rgba(184, 138, 62, 0.5);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.55s;
+                z-index: 2;
+            }
+            .env .card small {
+                font-size: 0.62rem;
+                letter-spacing: 0.3em;
+                text-transform: uppercase;
+                color: var(--gold);
+            }
+            .env .card strong {
+                font-family: var(--script);
+                font-weight: 400;
+                font-size: 2.1rem;
+                color: var(--wine);
+                line-height: 1.1;
+            }
+            .env .card span {
+                font-family: var(--serif);
+                font-size: 0.8rem;
+                color: var(--mute);
+            }
+            .env .front {
+                position: absolute;
+                inset: 0;
+                z-index: 3;
+                border-radius: 6px;
+                overflow: hidden;
+                pointer-events: none;
+            }
+            .env .front::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: #f2e4cd;
+                clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+            }
+            .env .front::after {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(to top, rgba(0, 0, 0, 0.06), transparent 60%);
+                clip-path: polygon(0 100%, 50% 50%, 100% 100%);
+            }
+            .env .flap {
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 0;
+                height: 62%;
+                z-index: 4;
+                transform-origin: top center;
+                transition:
+                    transform 0.7s ease,
+                    z-index 0s linear 0.35s;
+            }
+            .env .flap::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: #e4d0b2;
+                clip-path: polygon(0 0, 100% 0, 50% 100%);
+                filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.2));
+            }
+            .seal {
+                position: absolute;
+                left: 50%;
+                top: 62%;
+                width: 68px;
+                height: 68px;
+                margin: -34px 0 0 -34px;
+                border-radius: 50%;
+                z-index: 5;
+                background: radial-gradient(circle at 35% 30%, #3a5590, var(--wine) 60%, #0c1429);
+                display: grid;
+                place-items: center;
+                box-shadow:
+                    0 4px 10px rgba(0, 0, 0, 0.4),
+                    inset 0 0 0 4px rgba(255, 255, 255, 0.06),
+                    inset 0 0 0 6px rgba(0, 0, 0, 0.15);
+                font-family: var(--script);
+                color: var(--gold-l);
+                font-size: 1.9rem;
+                transition:
+                    transform 0.4s ease,
+                    opacity 0.4s ease;
+                animation: beat 1.8s ease-in-out infinite;
+            }
+            @keyframes beat {
+                0%,
+                100% {
+                    transform: scale(1);
+                }
+                50% {
+                    transform: scale(1.07);
+                }
+            }
+            #sobre .tap {
+                font-size: 0.7rem;
+                letter-spacing: 0.35em;
+                text-transform: uppercase;
+                color: rgba(255, 255, 255, 0.75);
+                animation: blink 1.6s ease-in-out infinite;
+            }
+            @keyframes blink {
+                50% {
+                    opacity: 0.35;
+                }
+            }
+            #sobre.open .seal {
+                transform: scale(0.4);
+                opacity: 0;
+                animation: none;
+            }
+            #sobre.open .flap {
+                transform: rotateX(180deg);
+                z-index: 1;
+            }
+            #sobre.open .card {
+                transform: translateY(-58%);
+            }
+            #sobre.open .tap,
+            #sobre.open .hint-top {
+                opacity: 0;
+                animation: none;
+                transition: opacity 0.4s;
+            }
+
+            /* ===== LAYOUT ===== */
+            .wrap {
+                max-width: 620px;
+                margin: 0 auto;
+                padding: 0 18px;
+            }
+            section {
+                padding: 48px 0;
+            }
+            .orn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 12px;
+                color: var(--gold);
+                margin: 0 auto 14px;
+            }
+            .orn::before,
+            .orn::after {
+                content: '';
+                height: 1px;
+                width: 56px;
+                background: linear-gradient(90deg, transparent, var(--gold));
+            }
+            .orn::after {
+                transform: scaleX(-1);
+            }
+            .kicker {
+                font-size: 0.7rem;
+                letter-spacing: 0.32em;
+                text-transform: uppercase;
+                color: var(--gold);
+                font-weight: 600;
+                text-align: center;
+            }
+            .title {
+                font-family: var(--script);
+                font-weight: 400;
+                color: var(--wine);
+                font-size: clamp(2.6rem, 11vw, 3.4rem);
+                line-height: 1.1;
+                text-align: center;
+                margin: 4px 0 18px;
+            }
+            .lead {
+                text-align: center;
+                color: var(--mute);
+                font-size: 0.98rem;
+                max-width: 480px;
+                margin: 0 auto;
+            }
+            .card {
+                background: #fff;
+                border-radius: 22px;
+                padding: 30px 22px;
+                box-shadow: 0 18px 40px -22px rgba(27, 42, 74, 0.35);
+                border: 1px solid rgba(184, 138, 62, 0.25);
+                position: relative;
+            }
+            .card.framed::before {
+                content: '';
+                position: absolute;
+                inset: 8px;
+                border: 1px solid rgba(184, 138, 62, 0.35);
+                border-radius: 16px;
+                pointer-events: none;
+            }
+
+            /* HERO */
+            .hero {
+                padding: 40px 18px 30px;
+                text-align: center;
+            }
+            .hero .school {
+                font-size: 0.68rem;
+                letter-spacing: 0.28em;
+                text-transform: uppercase;
+                color: var(--mute);
+            }
+            .arch {
+                width: min(300px, 78vw);
+                margin: 22px auto 0;
+                position: relative;
+            }
+            .arch .ph {
+                aspect-ratio: 3/4;
+                border-radius: 200px 200px 18px 18px;
+                overflow: hidden;
+                border: 5px solid #fff;
+                box-shadow:
+                    0 0 0 1px var(--gold),
+                    0 25px 45px -18px rgba(27, 42, 74, 0.55);
+            }
+            .arch .ph img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center 20%;
+            }
+            .arch .badge {
+                position: absolute;
+                left: 50%;
+                bottom: -18px;
+                transform: translateX(-50%);
+                background: var(--wine);
+                color: var(--gold-l);
+                padding: 8px 20px;
+                border-radius: 999px;
+                font-size: 0.68rem;
+                letter-spacing: 0.3em;
+                text-transform: uppercase;
+                white-space: nowrap;
+                box-shadow: 0 8px 18px -8px rgba(0, 0, 0, 0.4);
+            }
+            .hero .name {
+                font-family: var(--script);
+                font-weight: 400;
+                color: var(--wine);
+                font-size: clamp(3.4rem, 17vw, 4.8rem);
+                line-height: 1;
+                margin-top: 42px;
+            }
+            .hero .last {
+                font-family: var(--script);
+                font-weight: 400;
+                font-size: clamp(2.2rem, 11vw, 3rem);
+                line-height: 1;
+                color: var(--wine);
+                margin-top: 2px;
+            }
+            .hero .msg {
+                font-family: var(--serif);
+                font-style: italic;
+                font-size: 1.1rem;
+                color: var(--mute);
+                margin: 20px auto 0;
+                max-width: 420px;
+            }
+            .datebar {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 16px;
+                margin: 26px auto 0;
+                font-family: var(--serif);
+                color: var(--wine);
+            }
+            .datebar span {
+                font-size: 0.75rem;
+                letter-spacing: 0.25em;
+                text-transform: uppercase;
+                border-top: 1px solid var(--gold);
+                border-bottom: 1px solid var(--gold);
+                padding: 6px 4px;
+            }
+            .datebar b {
+                font-size: 3rem;
+                font-weight: 600;
+                line-height: 1;
+            }
+            .cd {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 10px;
+                margin: 32px auto 0;
+                max-width: 420px;
+            }
+            .cd div {
+                background: var(--wine);
+                color: #fff;
+                border-radius: 14px;
+                padding: 12px 4px;
+                box-shadow: 0 10px 20px -12px rgba(27, 42, 74, 0.7);
+            }
+            .cd b {
+                display: block;
+                font-family: var(--serif);
+                font-size: 1.7rem;
+                line-height: 1.1;
+                color: var(--gold-l);
+            }
+            .cd small {
+                font-size: 0.6rem;
+                letter-spacing: 0.2em;
+                text-transform: uppercase;
+                opacity: 0.85;
+            }
+            #cd-done {
+                display: none;
+                font-family: var(--script);
+                font-size: 2.2rem;
+                color: var(--wine);
+                margin-top: 24px;
+            }
+            .scroll {
+                margin-top: 28px;
+                font-size: 0.65rem;
+                letter-spacing: 0.3em;
+                text-transform: uppercase;
+                color: var(--mute);
+            }
+            .scroll::after {
+                content: '';
+                display: block;
+                width: 1px;
+                height: 34px;
+                margin: 10px auto 0;
+                background: linear-gradient(var(--gold), transparent);
+                animation: drop 1.8s ease-in-out infinite;
+            }
+            @keyframes drop {
+                0% {
+                    transform: scaleY(0);
+                    transform-origin: top;
+                }
+                50% {
+                    transform: scaleY(1);
+                    transform-origin: top;
+                }
+                51% {
+                    transform-origin: bottom;
+                }
+                100% {
+                    transform: scaleY(0);
+                    transform-origin: bottom;
+                }
+            }
+
+            /* INFO */
+            .invite-text {
+                text-align: center;
+                font-family: var(--serif);
+                font-size: 1.05rem;
+                line-height: 1.8;
+                color: var(--ink);
+            }
+            .kicker + .invite-text {
+                margin-top: 16px;
+            }
+            .invite-text strong {
+                color: var(--wine);
+            }
+            .facts {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 8px;
+                margin: 26px 0 6px;
+                text-align: center;
+            }
+            .fact {
+                padding: 14px 4px;
+                border-radius: 14px;
+                background: var(--cream);
+            }
+            .fact svg {
+                width: 26px;
+                height: 26px;
+                color: var(--gold);
+                margin: 0 auto 6px;
+                display: block;
+            }
+            .fact small {
+                display: block;
+                font-size: 0.6rem;
+                letter-spacing: 0.2em;
+                text-transform: uppercase;
+                color: var(--mute);
+            }
+            .fact b {
+                font-family: var(--serif);
+                font-size: 0.98rem;
+                color: var(--wine);
+                font-weight: 600;
+                line-height: 1.3;
+                display: block;
+            }
+            .btns {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: center;
+                margin-top: 22px;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 13px 22px;
+                border-radius: 999px;
+                font-size: 0.78rem;
+                font-weight: 600;
+                letter-spacing: 0.08em;
+                text-decoration: none;
+                border: 1.5px solid var(--wine);
+                color: var(--wine);
+                background: transparent;
+                transition: 0.25s;
+                cursor: pointer;
+            }
+            .btn:hover {
+                background: var(--wine);
+                color: #fff;
+            }
+            .btn svg {
+                width: 18px;
+                height: 18px;
+            }
+            .btn.wa {
+                background: var(--green);
+                border-color: var(--green);
+                color: #fff;
+                box-shadow: 0 10px 22px -10px rgba(31, 168, 85, 0.8);
+            }
+            .btn.wa:hover {
+                filter: brightness(1.07);
+            }
+            .btn.gold {
+                background: var(--gold-l);
+                border-color: var(--gold-l);
+                color: var(--wine-d);
+            }
+            .btn.ghost {
+                border-color: rgba(255, 255, 255, 0.6);
+                color: #fff;
+            }
+            .btn.ghost:hover {
+                background: #fff;
+                color: var(--wine);
+            }
+            .note {
+                text-align: center;
+                font-family: var(--serif);
+                font-style: italic;
+                color: var(--mute);
+                margin-top: 18px;
+                font-size: 0.95rem;
+            }
+
+            /* FIESTA */
+            .party {
+                background: linear-gradient(160deg, var(--wine-2), var(--wine-d));
+                color: #fff;
+                border-radius: 28px;
+                padding: 40px 22px;
+                text-align: center;
+                position: relative;
+                overflow: hidden;
+                box-shadow: 0 30px 50px -25px rgba(12, 20, 41, 0.8);
+            }
+            .party::before {
+                content: '';
+                position: absolute;
+                inset: 10px;
+                border: 1px solid rgba(226, 194, 122, 0.35);
+                border-radius: 20px;
+                pointer-events: none;
+            }
+            .party .kicker {
+                color: var(--gold-l);
+            }
+            .party .title {
+                color: #fff;
+            }
+            .party p {
+                color: rgba(255, 255, 255, 0.8);
+            }
+            .party .facts .fact {
+                background: rgba(255, 255, 255, 0.08);
+            }
+            .party .fact b {
+                color: #fff;
+            }
+            .party .fact small {
+                color: rgba(255, 255, 255, 0.65);
+            }
+            .band {
+                margin: 26px 0 6px;
+            }
+            .band small {
+                font-size: 0.65rem;
+                letter-spacing: 0.35em;
+                text-transform: uppercase;
+                color: var(--gold-l);
+            }
+            .band h3 {
+                font-family: var(--serif);
+                font-size: clamp(1.9rem, 9vw, 2.5rem);
+                letter-spacing: 0.06em;
+                line-height: 1.1;
+                background: linear-gradient(100deg, #f6e3a8, #c99a45 45%, #f6e3a8 70%, #b98a3a);
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+            }
+            .video {
+                position: relative;
+                margin: 20px auto 0;
+                border-radius: 18px;
+                overflow: hidden;
+                border: 2px solid rgba(226, 194, 122, 0.5);
+                max-width: 420px;
+                background: #000;
+            }
+            .video video {
+                display: block;
+                width: 100%;
+                height: auto;
+            }
+            .video button {
+                position: absolute;
+                inset: 0;
+                margin: auto;
+                width: 70px;
+                height: 70px;
+                border-radius: 50%;
+                border: 0;
+                background: rgba(255, 255, 255, 0.92);
+                color: var(--wine);
+                display: grid;
+                place-items: center;
+                cursor: pointer;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            }
+            .video button svg {
+                width: 28px;
+                height: 28px;
+                margin-left: 4px;
+            }
+            .video.playing button {
+                display: none;
+            }
+
+            /* GALERIA */
+            .gallery {
+                display: grid;
+                gap: 14px;
+                margin-top: 6px;
+            }
+            .gallery button {
+                border: 0;
+                padding: 0;
+                background: none;
+                cursor: zoom-in;
+                border-radius: 18px;
+                overflow: hidden;
+                box-shadow: 0 18px 35px -20px rgba(27, 42, 74, 0.6);
+                border: 4px solid #fff;
+            }
+            .gallery img {
+                width: 100%;
+                height: auto;
+                transition: transform 0.6s ease;
+            }
+            .gallery button:hover img {
+                transform: scale(1.03);
+            }
+
+            /* MENSAJE */
+            .quote-big {
+                font-family: var(--serif);
+                font-style: italic;
+                font-size: clamp(1.12rem, 4.6vw, 1.35rem);
+                line-height: 1.6;
+                color: var(--wine);
+                text-align: center;
+                margin: 4px 0 22px;
+            }
+            .quote-big::before {
+                content: '“';
+                display: block;
+                font-size: 4rem;
+                line-height: 0.6;
+                color: var(--gold);
+                margin-bottom: 6px;
+            }
+            .quotes p {
+                text-align: center;
+                color: var(--ink);
+                font-size: 0.95rem;
+                padding: 14px 0;
+                border-top: 1px dashed rgba(184, 138, 62, 0.45);
+            }
+            .amen {
+                font-family: var(--script);
+                font-size: 2.4rem;
+                color: var(--gold);
+                text-align: center;
+                margin-top: 12px;
+            }
+
+            /* GRACIAS */
+            .thx {
+                list-style: none;
+                display: grid;
+                gap: 12px;
+            }
+            .thx li {
+                display: flex;
+                gap: 14px;
+                align-items: flex-start;
+                background: #fff;
+                border-radius: 16px;
+                padding: 16px;
+                border: 1px solid rgba(184, 138, 62, 0.25);
+            }
+            .thx .n {
+                flex: none;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background: var(--cream-2);
+                color: var(--wine);
+                display: grid;
+                place-items: center;
+                font-family: var(--serif);
+                font-weight: 600;
+            }
+            .thx h4 {
+                font-family: var(--serif);
+                color: var(--wine);
+                font-size: 1.05rem;
+            }
+            .thx p {
+                font-size: 0.9rem;
+                color: var(--mute);
+            }
+
+            /* PLANTEL */
+            .staff {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 22px 14px;
+                margin-top: 8px;
+            }
+            .staff.three {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .person {
+                text-align: center;
+            }
+            .person .av {
+                width: min(120px, 100%);
+                aspect-ratio: 1;
+                margin: 0 auto 10px;
+                border-radius: 50%;
+                overflow: hidden;
+                border: 3px solid #fff;
+                box-shadow:
+                    0 0 0 1.5px var(--gold),
+                    0 12px 24px -12px rgba(27, 42, 74, 0.5);
+            }
+            .staff.three .av {
+                width: min(96px, 100%);
+            }
+            .person .av img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center 15%;
+            }
+            .person b {
+                display: block;
+                font-family: var(--serif);
+                font-size: 0.92rem;
+                color: var(--ink);
+                line-height: 1.3;
+            }
+            .person small {
+                display: block;
+                font-size: 0.62rem;
+                letter-spacing: 0.2em;
+                text-transform: uppercase;
+                color: var(--gold);
+                margin-top: 3px;
+            }
+            .sub {
+                font-family: var(--serif);
+                font-style: italic;
+                color: var(--wine);
+                text-align: center;
+                font-size: 1.15rem;
+                margin: 34px 0 16px;
+            }
+
+            /* ESTUDIANTES */
+            .students {
+                list-style: none;
+                columns: 2;
+                column-gap: 16px;
+                font-size: 0.74rem;
+                letter-spacing: 0.02em;
+            }
+            .students li {
+                break-inside: avoid;
+                padding: 7px 0;
+                border-bottom: 1px solid rgba(184, 138, 62, 0.2);
+                display: flex;
+                gap: 8px;
+                color: var(--ink);
+            }
+            .students li span:first-child {
+                color: var(--gold);
+                font-weight: 600;
+                font-family: var(--serif);
+            }
+            .students li.me {
+                background: var(--wine);
+                color: #fff;
+                border-radius: 10px;
+                padding: 8px 10px;
+                border: 0;
+                margin: 2px 0;
+            }
+            .students li.me span:first-child {
+                color: var(--gold-l);
+            }
+            .students li.me small {
+                display: block;
+                color: var(--gold-l);
+                font-size: 0.6rem;
+                letter-spacing: 0.15em;
+                text-transform: uppercase;
+            }
+
+            /* RSVP */
+            .rsvp {
+                text-align: center;
+                background: var(--cream-2);
+                border-radius: 28px;
+                padding: 44px 22px;
+                border: 1px solid rgba(184, 138, 62, 0.3);
+            }
+            .rsvp .title {
+                margin-bottom: 8px;
+            }
+            footer {
+                text-align: center;
+                padding: 40px 18px 50px;
+                color: var(--mute);
+                font-size: 0.72rem;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+            }
+            footer b {
+                display: block;
+                font-family: var(--script);
+                font-weight: 400;
+                font-size: 2.4rem;
+                letter-spacing: 0;
+                text-transform: none;
+                color: var(--wine);
+                margin-bottom: 4px;
+            }
+
+            /* MUSICA */
+            #music {
+                position: fixed;
+                right: 16px;
+                bottom: 16px;
+                z-index: 80;
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                border: 2px solid var(--gold-l);
+                background: var(--wine);
+                color: var(--gold-l);
+                display: none;
+                place-items: center;
+                cursor: pointer;
+                box-shadow: 0 10px 22px -8px rgba(12, 20, 41, 0.8);
+            }
+            #music.show {
+                display: grid;
+            }
+            #music svg {
+                width: 22px;
+                height: 22px;
+            }
+            #music .off {
+                display: none;
+            }
+            #music.muted .on {
+                display: none;
+            }
+            #music.muted .off {
+                display: block;
+            }
+            #music.playing {
+                animation: spin 6s linear infinite;
+            }
+            @keyframes spin {
+                to {
+                    transform: rotate(360deg);
+                }
+            }
+
+            /* LIGHTBOX */
+            #lb {
+                position: fixed;
+                inset: 0;
+                z-index: 90;
+                background: rgba(6, 10, 22, 0.92);
+                display: none;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                padding: 20px;
+            }
+            #lb.on {
+                display: flex;
+            }
+            #lb img {
+                max-height: 80vh;
+                width: auto;
+                border-radius: 10px;
+            }
+            #lb p {
+                color: #fff;
+                font-family: var(--serif);
+                font-style: italic;
+                margin-top: 12px;
+                text-align: center;
+            }
+            #lb button {
+                position: absolute;
+                top: 14px;
+                right: 16px;
+                background: none;
+                border: 0;
+                color: #fff;
+                font-size: 2.2rem;
+                cursor: pointer;
+                line-height: 1;
+            }
+
+            /* REVEAL */
+            .rv {
+                opacity: 0;
+                transform: translateY(26px);
+                transition:
+                    opacity 0.9s ease,
+                    transform 0.9s ease;
+            }
+            .rv.in {
+                opacity: 1;
+                transform: none;
+            }
+
+            @media (min-width: 760px) {
+                .gallery {
+                    grid-template-columns: 1fr 1fr;
+                }
+                .students {
+                    font-size: 0.8rem;
+                }
+                .card {
+                    padding: 40px 36px;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                * {
+                    animation: none !important;
+                    transition: none !important;
+                }
+                .rv {
+                    opacity: 1;
+                    transform: none;
+                }
+            }
+            .parents { margin: 26px auto 0; max-width: 440px; padding: 22px 16px; border-radius: 20px; background: #fff; border: 1px solid rgba(184, 138, 62, 0.35); }
+            .parents-k { font-size: 0.66rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 14px; }
+            .parents-grid { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+            .parent small { display: block; font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--mute); }
+            .parent b { display: block; font-family: var(--serif); font-size: 1.12rem; color: var(--wine); font-weight: 600; line-height: 1.35; }
+            .parents-amp { font-family: var(--script); font-size: 2.2rem; color: var(--gold); line-height: 1; }
+            .mia { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1.2rem; padding: 0.4rem 0.9rem; border-radius: 999px; border: 1px solid rgba(184, 138, 62, 0.35); font-size: 11px; letter-spacing: 0.04em; text-transform: none; color: var(--mute); text-decoration: none; }
+            .mia b { display: inline; font-family: var(--sans); font-size: 11px; font-weight: 600; color: var(--gold); margin: 0; }
+            .mia svg { width: 13px; height: 13px; fill: #25d366; flex-shrink: 0; }
+        </style>
+    </head>
+    <body>
+        <!-- SOBRE -->
+        <div id="sobre" role="button" tabindex="0" aria-label="Abrir invitación">
+            <p class="hint-top">Tienes una invitación de<b>Oskar Esteban</b></p>
+            <div class="env">
+                <div class="back"></div>
+                <div class="card"><small>Promoción 2026</small><strong>Mi Graduación</strong><span>12 · 12 · 2026</span></div>
+                <div class="front"></div>
+                <div class="flap"></div>
+                <div class="seal">OC</div>
+            </div>
+            <p class="tap">Toca para abrir</p>
+        </div>
+
+        <main>
+            <!-- HERO -->
+            <header class="hero wrap" id="inicio">
+                <p class="kicker">Promoción 2026 · 6° B</p>
+                <p class="school">Colegio Gabriel René Moreno · Fe y Alegría</p>
+                <div class="arch">
+                    <div class="ph">
+                        <img src="img/oskar.webp" width="800" height="1018" alt="Oskar Esteban Colque Corpa con toga y birrete" fetchpriority="high" />
+                    </div>
+                    <span class="badge">Bachiller</span>
+                </div>
+                <h1 class="name">Oskar Esteban</h1>
+                <p class="last">Colque Corpa</p>
+                <p class="msg">Con mucha alegría te invito a celebrar conmigo el final de esta etapa.</p>
+                <div class="datebar"><span>Sábado</span><b>12</b><span>Dic · 2026</span></div>
+                <div class="cd" id="cd">
+                    <div><b id="cd-d">00</b><small>Días</small></div>
+                    <div><b id="cd-h">00</b><small>Horas</small></div>
+                    <div><b id="cd-m">00</b><small>Min</small></div>
+                    <div><b id="cd-s">00</b><small>Seg</small></div>
+                </div>
+                <p id="cd-done">¡Llegó el gran día!</p>
+                <p class="scroll">Desliza</p>
+            </header>
+
+            <!-- ACTO -->
+            <section class="wrap" id="acto">
+                <div class="card framed rv">
+                    <div class="orn">✦</div>
+                    <p class="kicker">Acto de Graduación</p>
+                    <p class="invite-text">
+                        La Dirección, el Plantel Docente, Padres de Familia y la <strong>Promoción 2026</strong> del Colegio
+                        <strong>Gabriel René Moreno Fe y Alegría</strong> saludan a usted y tienen el agrado de invitarle al solemne
+                        <strong>Acto de Graduación</strong>.
+                    </p>
+                    <div class="facts">
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M3 10h18M8 3v4M16 3v4" /></svg
+                            ><small>Fecha</small><b>Sáb 12 Dic</b>
+                        </div>
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" /></svg
+                            ><small>Hora</small><b>9:00 a.m.</b>
+                        </div>
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5" /></svg
+                            ><small>Lugar</small><b>Colegio</b>
+                        </div>
+                    </div>
+                    <div class="btns">
+                        <a
+                            class="btn"
+                            target="_blank"
+                            rel="noopener"
+                            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Graduaci%C3%B3n%20de%20Oskar%20Esteban%20Colque%20Corpa&dates=20261212T090000/20261212T120000&ctz=America/La_Paz&details=Acto%20de%20Graduaci%C3%B3n%20%C2%B7%20Promoci%C3%B3n%202026%20%C2%B7%20Colegio%20Gabriel%20Ren%C3%A9%20Moreno%20Fe%20y%20Alegr%C3%ADa"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M3 10h18M8 3v4M16 3v4" /></svg
+                            >Agendar</a
+                        >
+                    </div>
+                    <p class="note">Agradecemos gentilmente su distinguida presencia.</p>
+                </div>
+            </section>
+
+            <!-- FIESTA -->
+            <section class="wrap" id="fiesta">
+                <div class="party rv">
+                    <div class="orn" style="color: var(--gold-l)">✦</div>
+                    <p class="kicker">Después del acto…</p>
+                    <h2 class="title">¡A celebrar!</h2>
+                    <p>Cerramos este gran día como se merece: con música, baile y mucha alegría junto a la Promoción 2026. ¡Te esperamos!</p>
+                    <div class="facts">
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M3 10h18M8 3v4M16 3v4" /></svg
+                            ><small>Fecha</small><b>Sáb 12 Dic</b>
+                        </div>
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" /></svg
+                            ><small>Hora</small><b>8:00 p.m.</b>
+                        </div>
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z" />
+                                <circle cx="12" cy="10" r="2.5" /></svg
+                            ><small>Lugar</small><b>Cancha Sintética, Comarapa</b>
+                        </div>
+                    </div>
+                    <div class="band">
+                        <small>Ameniza la noche</small>
+                        <h3>GRUPO AGUANILE</h3>
+                    </div>
+                    <div class="video" id="party-wrap">
+                        <video id="party-video" src="img/aguanile.mp4" poster="img/aguanile-poster.webp" playsinline preload="none"></video>
+                        <button type="button" id="party-play" aria-label="Reproducir video">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                        </button>
+                    </div>
+                    <div class="btns">
+                        <a
+                            class="btn gold"
+                            target="_blank"
+                            rel="noopener"
+                            href="https://www.google.com/maps/search/?api=1&query=Cancha%20Sint%C3%A9tica%20Comarapa%20Bolivia"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z" />
+                                <circle cx="12" cy="10" r="2.5" /></svg
+                            >Cómo llegar</a
+                        >
+                        <a
+                            class="btn ghost"
+                            target="_blank"
+                            rel="noopener"
+                            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiesta%20de%20Graduaci%C3%B3n%20%C2%B7%20Promoci%C3%B3n%202026&dates=20261212T200000/20261213T040000&ctz=America/La_Paz&location=Cancha%20Sint%C3%A9tica%20Comarapa&details=Fiesta%20de%20graduaci%C3%B3n%20amenizada%20por%20el%20Grupo%20Aguanile"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M3 10h18M8 3v4M16 3v4" /></svg
+                            >Agendar fiesta</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- GALERIA -->
+            <section class="wrap" id="album">
+                <div class="orn">✦</div>
+                <p class="kicker">Recuerdos</p>
+                <h2 class="title">Nuestra promoción</h2>
+                <div class="gallery rv">
+                    <button type="button" data-lb="img/grupo-1400.webp" data-cap="Promoción 2026">
+                        <img
+                            src="img/grupo-800.webp"
+                            srcset="img/grupo-800.webp 800w, img/grupo-1400.webp 1400w"
+                            sizes="(min-width:760px) 300px, 92vw"
+                            width="1400"
+                            height="689"
+                            loading="lazy"
+                            alt="Foto grupal de la Promoción 2026"
+                        />
+                    </button>
+                    <button type="button" data-lb="img/grupo2-1600.webp" data-cap="Promoción 2026">
+                        <img
+                            src="img/grupo2-800.webp"
+                            srcset="img/grupo2-800.webp 800w, img/grupo2-1600.webp 1600w"
+                            sizes="(min-width:760px) 300px, 92vw"
+                            width="1600"
+                            height="1116"
+                            loading="lazy"
+                            alt="Segunda foto grupal de la Promoción 2026"
+                        />
+                    </button>
+                </div>
+            </section>
+
+            <!-- MENSAJE -->
+            <section class="wrap" id="mensaje">
+                <div class="card framed rv">
+                    <div class="orn">✦</div>
+                    <p class="kicker">Mensaje</p>
+                    <p class="quote-big">Eres dueño del mundo, no sientas temor, jamás te desanimes.</p>
+                    <div class="quotes">
+                        <p>“Camina siempre hacia adelante, con la frente alta y la seguridad de que has de vencer, por más obstáculos que encuentres en tu camino.”</p>
+                        <p>“No te dejes llevar por la impaciencia, la envidia o la venganza; cultiva la paciencia, la tolerancia, el perdón y el amor hacia tus padres, hermanos y semejantes.”</p>
+                        <p>“Sé tú mismo, firme en la palabra, seguro en tu pensamiento y honesto en tus actos. Coopera con tu Patria, engrandécela y engrandécete a ti mismo y ora, que quien a Dios tiene, nada le falta.”</p>
+                    </div>
+                    <p class="amen">Solo Dios basta</p>
+                </div>
+            </section>
+
+            <!-- GRACIAS -->
+            <section class="wrap" id="gracias">
+                <div class="orn">✦</div>
+                <p class="kicker">Agradecimiento</p>
+                <h2 class="title">Gracias</h2>
+                <ul class="thx rv">
+                    <li>
+                        <span class="n">I</span>
+                        <div>
+                            <h4>A Dios</h4>
+                            <p>Porque nunca nos abandonó y por habernos permitido alcanzar una de las metas más importantes de la vida.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="n">II</span>
+                        <div>
+                            <h4>A nuestros padres</h4>
+                            <p>
+                                Por el amor que nos brindan, sus desvelos, sacrificios, su amistad y su apoyo incondicional; gracias ante todo por ser
+                                nuestros padres.
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="n">III</span>
+                        <div>
+                            <h4>A nuestros profesores</h4>
+                            <p>Por sus consejos, paciencia y enseñanzas, formando en nosotros personas de bien.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="n">IV</span>
+                        <div>
+                            <h4>A nuestros compañeros</h4>
+                            <p>Por la sincera amistad que nos unió y el verdadero compañerismo demostrado durante todos estos años de estudio.</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- PLANTEL -->
+            <section class="wrap" id="plantel">
+                <div class="card rv">
+                    <div class="orn">✦</div>
+                    <p class="kicker">Plantel</p>
+                    <h2 class="title">Autoridades</h2>
+                    <div class="staff">
+                        <div class="person">
+                            <div class="av"><img src="img/staff-1.webp" loading="lazy" alt="Hno. Gregorio Delgado Soler" /></div>
+                            <b>Hno. Gregorio Delgado Soler</b><small>Coordinador</small>
+                        </div>
+                        <div class="person">
+                            <div class="av"><img src="img/staff-2.webp" loading="lazy" alt="Lic. Cristina Salguero Sandoval" /></div>
+                            <b>Lic. Cristina Salguero Sandoval</b><small>Directora Secundaria</small>
+                        </div>
+                    </div>
+                    <p class="sub">Nuestros tutores</p>
+                    <div class="staff three">
+                        <div class="person">
+                            <div class="av"><img src="img/staff-3.webp" loading="lazy" alt="Lic. Rosa Quirós López" /></div>
+                            <b>Lic. Rosa Quirós López</b><small>Tutora</small>
+                        </div>
+                        <div class="person">
+                            <div class="av"><img src="img/staff-4.webp" loading="lazy" alt="Lic. Christian Ayaviri Delgadillo" /></div>
+                            <b>Lic. Christian Ayaviri Delgadillo</b><small>Tutor</small>
+                        </div>
+                        <div class="person">
+                            <div class="av"><img src="img/staff-5.webp" loading="lazy" alt="Lic. Reinerio Salguero Sandoval" /></div>
+                            <b>Lic. Reinerio Salguero Sandoval</b><small>Tutor</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ESTUDIANTES -->
+            <section class="wrap" id="estudiantes">
+                <div class="orn">✦</div>
+                <p class="kicker">Promoción 2026</p>
+                <h2 class="title">Mis compañeros</h2>
+                <ol class="students rv">
+                    <li><span>01</span><span>ALVARADO LIMON CARLO JESUS</span></li>
+                    <li><span>02</span><span>ARANDIA CRUZ YULI SANDY</span></li>
+                    <li><span>03</span><span>ARANIBAR CLAURE OLIVER</span></li>
+                    <li><span>04</span><span>BANEGAS SANDOVAL YULIANA DUVEIZA</span></li>
+                    <li><span>05</span><span>BARRIGA LINO ERICK ESTEVE</span></li>
+                    <li><span>06</span><span>CANDIA SANABRIA BRANDON LEONEL</span></li>
+                    <li><span>07</span><span>CHOQUE ALVARADO ARTURO GADIEL</span></li>
+                    <li><span>08</span><span>CHOQUE CACERES RONY MIGUEL</span></li>
+                    <li class="me"><span>09</span><span>COLQUE CORPA OSKAR ESTEBAN<small>Graduado anfitrión</small></span></li>
+                    <li><span>10</span><span>CRESPO CALVIMONTES VICTOR ALEJ.</span></li>
+                    <li><span>11</span><span>MALDONADO OLIVERA RUTH EMELI</span></li>
+                    <li><span>12</span><span>MAMANI ANTEZANA JHAIR JHUSSIE</span></li>
+                    <li><span>13</span><span>OLIVERA TORRICO JHOEL</span></li>
+                    <li><span>14</span><span>OPORTO SALVATIERRA MILENA NATALIA</span></li>
+                    <li><span>15</span><span>ORTIZ HERBAS NAIRA ESTHER</span></li>
+                    <li><span>16</span><span>PEREZ LOZADA ARNOLD</span></li>
+                    <li><span>17</span><span>PINTO CLAURE CARLOS DAMIAN</span></li>
+                    <li><span>18</span><span>QUISPE ACARAPI KARINA</span></li>
+                    <li><span>19</span><span>QUISPE ACARAPI VANESA</span></li>
+                    <li><span>20</span><span>REYNA SALGUERO DAVINIA</span></li>
+                    <li><span>21</span><span>RIOS CESPEDES SASHA MITCHEL</span></li>
+                    <li><span>22</span><span>RIOS SALGUERO YOHANA</span></li>
+                    <li><span>23</span><span>RODRIGUEZ MELGAREJO JHOANA</span></li>
+                    <li><span>24</span><span>ROJAS YEVARA ERICA</span></li>
+                    <li><span>25</span><span>SANCA SANDY DEYDANIA</span></li>
+                    <li><span>26</span><span>TAPIA BERBETTY DAFNE FIORELLA</span></li>
+                    <li><span>27</span><span>TOLEDO FLORES MISHELL ABIGAIL</span></li>
+                    <li><span>28</span><span>TORRICO AGUILAR FLOR DE LIZ</span></li>
+                    <li><span>29</span><span>VARGAS ZAMBRANA EVELIN</span></li>
+                    <li><span>30</span><span>VERDUGUEZ QUIROZ SEBASTIAN</span></li>
+                    <li><span>31</span><span>VILLARROEL PEÑARRIETA MARIA ISABEL</span></li>
+                </ol>
+            </section>
+
+            <!-- RSVP -->
+            <section class="wrap" id="confirmar">
+                <div class="rsvp rv">
+                    <div class="orn">✦</div>
+                    <h2 class="title">Confirma tu asistencia</h2>
+                    <p class="lead">Tu presencia hará de este día un recuerdo aún más especial.</p>
+                    <div class="parents">
+                        <p class="parents-k">Con cariño, sus padres</p>
+                        <div class="parents-grid">
+                            <div class="parent"><small>Madre</small><b>Jhenny Anahy Corpa Paredes</b></div>
+                            <span class="parents-amp">&amp;</span>
+                            <div class="parent"><small>Padre</small><b>Oscar Colques Corpa</b></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer><b>Oskar Esteban</b>Colegio Gabriel René Moreno Fe y Alegría<br />12 de diciembre de 2026<br /><a class="mia" href="https://wa.me/59179007521?text=%C2%A1Hola%21%20%F0%9F%91%8B%20Vi%20la%20invitaci%C3%B3n%20digital%20de%20graduaci%C3%B3n%20de%20Oskar%20Esteban%20y%20me%20encant%C3%B3%20%E2%9C%A8%20Quiero%20una%20igual%20para%20m%C3%AD%20%F0%9F%8E%93" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.84 9.84 0 0 0 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-1.13.07-1.82-.11a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>¿Te gustó? <b>Quiero la mía</b></a></footer>
+
+        <audio id="bgm" src="img/musica.mp3" loop preload="auto"></audio>
+        <button type="button" id="music" aria-label="Música de fondo">
+            <svg class="on" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z" /></svg
+            ><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 5 6 9H2v6h4l5 4V5z" />
+                <path d="m23 9-6 6M17 9l6 6" />
+            </svg>
+        </button>
+
+        <div id="lb" role="dialog" aria-modal="true">
+            <button type="button" id="lb-x" aria-label="Cerrar">×</button><img id="lb-img" alt="" />
+            <p id="lb-cap"></p>
+        </div>
+
+        <script>
+            (function () {
+                var s = document.getElementById('sobre'),
+                    opened = false;
+                var bgm = document.getElementById('bgm'),
+                    mb = document.getElementById('music'),
+                    userMuted = false;
+                bgm.volume = 0.6;
+                function sync() {
+                    mb.classList.toggle('playing', !bgm.paused);
+                    mb.classList.toggle('muted', bgm.paused);
+                }
+                bgm.addEventListener('play', sync);
+                bgm.addEventListener('pause', sync);
+                mb.addEventListener('click', function () {
+                    if (bgm.paused) {
+                        userMuted = false;
+                        bgm.play();
+                    } else {
+                        userMuted = true;
+                        bgm.pause();
+                    }
+                });
+                function open() {
+                    if (opened) return;
+                    opened = true;
+                    s.classList.add('open');
+                    mb.classList.add('show');
+                    var pr = bgm.play();
+                    if (pr && pr.catch) pr.catch(sync);
+                    setTimeout(function () {
+                        s.classList.add('gone');
+                        document.documentElement.classList.remove('lock');
+                    }, 1700);
+                    setTimeout(function () {
+                        s.remove();
+                    }, 2800);
+                }
+                s.addEventListener('click', open);
+                s.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        open();
+                    }
+                });
+
+                var t = new Date('2026-12-12T09:00:00-04:00').getTime();
+                function p(n) {
+                    return String(n).padStart(2, '0');
+                }
+                function tick() {
+                    var d = t - Date.now();
+                    if (d <= 0) {
+                        document.getElementById('cd').style.display = 'none';
+                        document.getElementById('cd-done').style.display = 'block';
+                        return;
+                    }
+                    document.getElementById('cd-d').textContent = p(Math.floor(d / 864e5));
+                    document.getElementById('cd-h').textContent = p(Math.floor(d / 36e5) % 24);
+                    document.getElementById('cd-m').textContent = p(Math.floor(d / 6e4) % 60);
+                    document.getElementById('cd-s').textContent = p(Math.floor(d / 1e3) % 60);
+                }
+                tick();
+                setInterval(tick, 1000);
+
+                var io = new IntersectionObserver(
+                    function (es) {
+                        es.forEach(function (e) {
+                            if (e.isIntersecting) {
+                                e.target.classList.add('in');
+                                io.unobserve(e.target);
+                            }
+                        });
+                    },
+                    {threshold: 0.12},
+                );
+                document.querySelectorAll('.rv').forEach(function (el) {
+                    io.observe(el);
+                });
+
+                var v = document.getElementById('party-video'),
+                    w = document.getElementById('party-wrap');
+                document.getElementById('party-play').addEventListener('click', function () {
+                    w.classList.add('playing');
+                    v.controls = true;
+                    v.play();
+                });
+                v.addEventListener('play', function () {
+                    bgm.pause();
+                });
+                v.addEventListener('pause', function () {
+                    if (!userMuted) bgm.play();
+                });
+                v.addEventListener('play', function () {
+                    w.classList.add('playing');
+                });
+
+                var lb = document.getElementById('lb'),
+                    li = document.getElementById('lb-img'),
+                    lc = document.getElementById('lb-cap');
+                document.querySelectorAll('[data-lb]').forEach(function (b) {
+                    b.addEventListener('click', function () {
+                        li.src = b.dataset.lb;
+                        lc.textContent = b.dataset.cap || '';
+                        lb.classList.add('on');
+                    });
+                });
+                function close() {
+                    lb.classList.remove('on');
+                    li.src = '';
+                }
+                document.getElementById('lb-x').addEventListener('click', close);
+                lb.addEventListener('click', function (e) {
+                    if (e.target === lb) close();
+                });
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape') close();
+                });
+            })();
+        </script>
+    </body>
+</html>
